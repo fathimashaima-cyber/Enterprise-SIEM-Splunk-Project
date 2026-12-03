@@ -1,6 +1,6 @@
 # Enterprise SIEM Integration with Splunk
 
-# Executive Summary
+# Summary
 
 This project demonstrates the implementation of a centralized Security Information and Event Management (SIEM) solution using Splunk Enterprise within a simulated enterprise environment.
 
@@ -10,7 +10,7 @@ The project simulates the responsibilities of a SOC Analyst by monitoring securi
 
 ---
 
-# 🎯 Objectives
+# Objectives
 
 - Deploy Splunk Enterprise
 - Configure Splunk Universal Forwarder
@@ -23,7 +23,7 @@ The project simulates the responsibilities of a SOC Analyst by monitoring securi
 
 ---
 
-# 🏗️ Architecture
+# Architecture
 
 ```
 Ubuntu Client
@@ -44,7 +44,7 @@ Splunk Enterprise Server
 ```
 
 ---
-# 🖥️ Environment
+# Environment
 
 | Component | Technology |
 |------------|------------|
@@ -57,7 +57,7 @@ Splunk Enterprise Server
 
 ---
 
-# 🔍 Security Use Cases
+# Security Use Cases
 
 - SSH Brute Force Detection
 - Failed Login Monitoring
@@ -68,7 +68,7 @@ Splunk Enterprise Server
 
 ---
 
-# 📊 Features
+# Features
 
 - Centralized Log Collection
 - Real-Time Monitoring
@@ -80,7 +80,7 @@ Splunk Enterprise Server
 
   ---
 
-# 📂 Log Sources
+# Log Sources
 
 - `/var/log/auth.log`
 - Apache Access Logs
@@ -89,7 +89,7 @@ Splunk Enterprise Server
 
   ---
 
-# 📚 Learning Outcomes
+# Learning Outcomes
 
 Through this project I learned:
 
