@@ -1,6 +1,6 @@
-# 🛡️ Enterprise SIEM Integration with Splunk
+# Enterprise SIEM Integration with Splunk
 
-# 📌 Executive Summary
+# Executive Summary
 
 This project demonstrates the implementation of a centralized Security Information and Event Management (SIEM) solution using Splunk Enterprise within a simulated enterprise environment.
 
