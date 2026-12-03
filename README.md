@@ -106,7 +106,7 @@ Through this project I learned:
 
   ---
 
-# 📄 Disclaimer
+# Disclaimer
 
 This project was developed in a controlled laboratory environment for cybersecurity education, security monitoring practice, and defensive research purposes only.
 
